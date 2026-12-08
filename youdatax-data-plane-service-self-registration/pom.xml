@@ -11,14 +11,19 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-web</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    api(project(":spi:data-plane-selector:data-plane-selector-spi"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-spi-data-plane-selector</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
+      <dependency>
+        <groupId>org.youdatax.common</groupId>
+        <artifactId>youdatax-common-spi-data-plane</artifactId>
+        <version>0.1.5.0</version>
+      </dependency>      
       
 <!--    testImplementation(project(":core:common:junit"))  -->
       <dependency>

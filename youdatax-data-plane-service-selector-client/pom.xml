@@ -11,37 +11,37 @@
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-spi-data-plane-selector</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    api(project(":spi:common:auth-spi"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-spi-auth</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    api(project(":spi:common:http-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-http</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:transform-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-transform</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    implementation(project(":core:common:lib:transform-lib"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-lib-transform</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:common:lib:util-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-util</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":extensions:common:json-ld"))
       <dependency>

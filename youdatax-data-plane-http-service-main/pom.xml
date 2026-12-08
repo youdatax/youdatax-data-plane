@@ -11,7 +11,7 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-http</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    api(project(":spi:data-plane:data-plane-spi"))-->
       <dependency>
@@ -29,13 +29,13 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-util</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:data-plane:data-plane-util"))-->
       <dependency>
         <groupId>org.youdatax.datap</groupId>
         <artifactId>youdatax-data-plane-lib-util</artifactId>
-        <version>0.0.4-SNAPSHOT</version>
+        <version>0.1.5-SNAPSHOT</version>
       </dependency>
       
 <!--    testImplementation(project(":core:common:junit"))-->

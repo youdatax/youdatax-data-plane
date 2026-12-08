@@ -21,25 +21,25 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-jwt</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>      
 <!--    api(project(":spi:common:token-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-token</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>      
 <!--    api(project(":spi:data-plane:data-plane-spi"))-->
       <dependency>
-        <groupId>org.youdatax.dataplane</groupId>
-        <artifactId>youdatax-data-plane-spi</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.common</groupId>
+        <artifactId>youdatax-common-spi-data-plane</artifactId>
+        <version>0.1.5.0</version>
       </dependency>  
 <!--    implementation(project(":core:common:lib:token-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-token</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency> 
        
 <!--    testImplementation(project(":core:common:junit"))  -->
