@@ -11,7 +11,7 @@
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-spi-data-address-kafka</artifactId> 
-        <version>0.0.4.2</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    api(project(":spi:data-plane:data-plane-spi"))-->
       <dependency>
@@ -23,19 +23,19 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-util</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>      
 <!--    implementation(project(":core:common:lib:validator-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-json-validator</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>      
 <!--    implementation(project(":core:data-plane:data-plane-util"))-->
       <dependency>
-        <groupId>org.youdatax.dataplane</groupId>
+        <groupId>org.youdatax.datap</groupId>
         <artifactId>youdatax-data-plane-lib-util</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <version>0.1.5-SNAPSHOT</version>
       </dependency>    
 <!--    implementation(project(":extensions:common:validator:validator-data-address-kafka"))--> 
       <dependency>

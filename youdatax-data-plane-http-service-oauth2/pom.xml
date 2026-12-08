@@ -27,25 +27,25 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-oauth2-client</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>        
 <!--     api(project(":spi:common:jwt-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-jwt</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>        
 <!--    implementation(project(":core:common:lib:token-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-token</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>        
 <!--    implementation(project(":spi:common:keys-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-keys</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 
 <!--    testImplementation(project(":core:common:junit"))-->

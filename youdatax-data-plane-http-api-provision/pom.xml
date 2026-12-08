@@ -17,13 +17,13 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-http</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:web-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-web</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    implementation(project(":extensions:common:validator:validator-data-address-http-data"))
       <dependency>

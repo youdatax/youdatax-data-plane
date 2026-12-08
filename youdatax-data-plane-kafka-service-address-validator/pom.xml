@@ -11,19 +11,19 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-common</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    api(project(":spi:common:validator-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-validator</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:data-address:data-address-kafka-spi"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
-        <artifactId>youdatax-common-spi-data-address-kafka</artifactId>
-        <version>0.0.4.2</version>
+        <artifactId>youdatax-common-spi-data-address-kafka</artifactId>  
+        <version>0.1.5.0</version>
       </dependency>
 
 <!--    testImplementation(project(":core:common:junit-base"));-->
