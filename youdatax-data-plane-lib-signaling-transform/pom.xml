@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.datap</groupId>
   <artifactId>youdatax-data-plane-lib-signaling-transform</artifactId>
-  <version>0.1.5-SNAPSHOT</version>
+  <version>0.1.5.0</version>
   <name>yospace-ext-data-plane-signaling-transform</name>
   <description>yospace-ext-data-plane-signaling-transform</description>
   
