@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.datap</groupId>
   <artifactId>youdatax-data-plane-service-transfer-client</artifactId>
-  <version>0.0.4.0</version>
+  <version>0.1.5-SNAPSHOT</version>
   <name>yospace-ext-control-plane-api-client</name>
   <description>yospace-ext-control-plane-api-client</description>
   
@@ -27,9 +27,9 @@
       </dependency>    
 <!--    api(project(":spi:data-plane:data-plane-spi"))-->
       <dependency>
-        <groupId>org.youdatax.datap</groupId> 
-        <artifactId>youdatax-data-plane-spi</artifactId>
-        <version>0.0.4.0</version>
+        <groupId>org.youdatax.common</groupId> 
+        <artifactId>youdatax-common-spi-data-plane</artifactId>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(libs.failsafe.core)
 failsafe-core = { module = "dev.failsafe:failsafe", version.ref = "failsafe" }-->
