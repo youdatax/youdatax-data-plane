@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.datap</groupId>
   <artifactId>youdatax-data-plane-service-main</artifactId>
-  <version>0.1.5-SNAPSHOT</version>
+  <version>0.1.5.0</version>
   <name>yospace-core-data-plane-core</name>
   <description>yospace-core-data-plane-core</description>
   
@@ -47,7 +47,7 @@
       <dependency>
         <groupId>org.youdatax.datap</groupId>
         <artifactId>youdatax-data-plane-lib-util</artifactId>
-        <version>0.1.5-SNAPSHOT</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:common:lib:state-machine-lib"))-->
       <dependency>
