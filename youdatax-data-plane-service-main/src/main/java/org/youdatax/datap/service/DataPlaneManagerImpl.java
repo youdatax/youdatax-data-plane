@@ -93,88 +93,100 @@ public class DataPlaneManagerImpl extends AbstractStateEntityManager<DataFlow, D
     private ResourceDefinitionGeneratorManager resourceDefinitionGeneratorManager;
     private ProvisionerManager provisionerManager;
 
+    private ConsumerDataPlaneManager consumerManager;    
+    private ProviderDataPlaneManager providerManager;   
+    
     private DataPlaneManagerImpl() {
 
     }
 
     @Override
+//    public Result<Void> validate(DataFlowStartMessage dataRequest) {
+//        if (PULL.equals(dataRequest.getFlowType())) {
+//            return success();
+//        } else {
+//            var transferService = transferServiceRegistry.resolveTransferService(dataRequest);
+//            if (transferService != null) {
+//                return transferService.validate(dataRequest);
+//            }
+//
+//            if (resourceDefinitionGeneratorManager.sourceTypes().contains(dataRequest.getSourceDataAddress().getType())) {
+//                return Result.success();
+//            }
+//
+//            return Result.failure(format("Cannot find a transfer Service that can handle %s source and %s destination",
+//                    dataRequest.getSourceType(), dataRequest.getDestinationType()));
+//        }
+//    }
     public Result<Void> validate(DataFlowStartMessage dataRequest) {
-        if (PULL.equals(dataRequest.getFlowType())) {
-            return success();
-        } else {
-            var transferService = transferServiceRegistry.resolveTransferService(dataRequest);
-            if (transferService != null) {
-                return transferService.validate(dataRequest);
-            }
-
-            if (resourceDefinitionGeneratorManager.sourceTypes().contains(dataRequest.getSourceDataAddress().getType())) {
-                return Result.success();
-            }
-
-            return Result.failure(format("Cannot find a transfer Service that can handle %s source and %s destination",
-                    dataRequest.getSourceType(), dataRequest.getDestinationType()));
-        }
+    	return providerManager.validate(dataRequest);    
     }
 
     @Override
+//    public StatusResult<DataFlowResponseMessage> provision(DataFlowProvisionMessage message) {
+//        var dataFlow = DataFlow.Builder.newInstance()
+//                .id(message.getProcessId())
+//                .destination(message.getDestination())
+//                .callbackAddress(message.getCallbackAddress())
+//                .traceContext(telemetry.getCurrentTraceContext())
+//                .properties(message.getProperties())
+//                .transferType(message.getTransferType())
+//                .runtimeId(runtimeId)
+//                .build();
+//
+//        var resources = resourceDefinitionGeneratorManager.generateConsumerResourceDefinition(dataFlow);
+//        if (resources.isEmpty()) {
+//            dataFlow.transitionToNotified();
+//        } else {
+//            dataFlow.addResourceDefinitions(resources);
+//            dataFlow.transitionToProvisioning();
+//        }
+//
+//        update(dataFlow);
+//
+//        return StatusResult.success(DataFlowResponseMessage.Builder.newInstance()
+//                .provisioning(!resources.isEmpty())
+//                .build());
+//    }
     public StatusResult<DataFlowResponseMessage> provision(DataFlowProvisionMessage message) {
-        var dataFlow = DataFlow.Builder.newInstance()
-                .id(message.getProcessId())
-                .destination(message.getDestination())
-                .callbackAddress(message.getCallbackAddress())
-                .traceContext(telemetry.getCurrentTraceContext())
-                .properties(message.getProperties())
-                .transferType(message.getTransferType())
-                .runtimeId(runtimeId)
-                .build();
-
-        var resources = resourceDefinitionGeneratorManager.generateConsumerResourceDefinition(dataFlow);
-        if (resources.isEmpty()) {
-            dataFlow.transitionToNotified();
-        } else {
-            dataFlow.addResourceDefinitions(resources);
-            dataFlow.transitionToProvisioning();
-        }
-
-        update(dataFlow);
-
-        return StatusResult.success(DataFlowResponseMessage.Builder.newInstance()
-                .provisioning(!resources.isEmpty())
-                .build());
+    	return consumerManager.provision(message);
     }
 
     @Override
+//    public StatusResult<DataFlowResponseMessage> start(DataFlowStartMessage startMessage) {
+//        var existingDataFlow = store.findByIdAndLease(startMessage.getProcessId());
+//
+//        if (existingDataFlow.failed()) {
+//            if (existingDataFlow.reason() == StoreFailure.Reason.NOT_FOUND) {
+//                var dataFlow = createNewDataFlow(startMessage);
+//
+//                var resources = resourceDefinitionGeneratorManager.generateProviderResourceDefinition(dataFlow);
+//                if (!resources.isEmpty()) {
+//                    dataFlow.addResourceDefinitions(resources);
+//                    dataFlow.transitionToProvisioning();
+//                    update(dataFlow);
+//                    return StatusResult.success(DataFlowResponseMessage.Builder.newInstance()
+//                            .provisioning(true)
+//                            .build());
+//                } else {
+//                    return triggerDataFlow(dataFlow)
+//                            .map(edr -> DataFlowResponseMessage.Builder.newInstance().dataAddress(edr).build());
+//                }
+//            }
+//
+//            return StatusResult.from(existingDataFlow).mapFailure();
+//        }
+//
+//        var dataFlow = existingDataFlow.getContent();
+//        if (!dataFlow.isProvisionCompleted()) {
+//            return StatusResult.failure(ERROR_RETRY, "Provisioning has not completed");
+//        }
+//
+//        return triggerDataFlow(dataFlow)
+//                .map(edr -> DataFlowResponseMessage.Builder.newInstance().dataAddress(edr).build());
+//    }
     public StatusResult<DataFlowResponseMessage> start(DataFlowStartMessage startMessage) {
-        var existingDataFlow = store.findByIdAndLease(startMessage.getProcessId());
-
-        if (existingDataFlow.failed()) {
-            if (existingDataFlow.reason() == StoreFailure.Reason.NOT_FOUND) {
-                var dataFlow = createNewDataFlow(startMessage);
-
-                var resources = resourceDefinitionGeneratorManager.generateProviderResourceDefinition(dataFlow);
-                if (!resources.isEmpty()) {
-                    dataFlow.addResourceDefinitions(resources);
-                    dataFlow.transitionToProvisioning();
-                    update(dataFlow);
-                    return StatusResult.success(DataFlowResponseMessage.Builder.newInstance()
-                            .provisioning(true)
-                            .build());
-                } else {
-                    return triggerDataFlow(dataFlow)
-                            .map(edr -> DataFlowResponseMessage.Builder.newInstance().dataAddress(edr).build());
-                }
-            }
-
-            return StatusResult.from(existingDataFlow).mapFailure();
-        }
-
-        var dataFlow = existingDataFlow.getContent();
-        if (!dataFlow.isProvisionCompleted()) {
-            return StatusResult.failure(ERROR_RETRY, "Provisioning has not completed");
-        }
-
-        return triggerDataFlow(dataFlow)
-                .map(edr -> DataFlowResponseMessage.Builder.newInstance().dataAddress(edr).build());
+    	return providerManager.start(startMessage);    	
     }
 
     @Override
