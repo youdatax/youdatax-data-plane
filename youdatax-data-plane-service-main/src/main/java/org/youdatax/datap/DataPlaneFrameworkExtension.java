@@ -11,10 +11,10 @@
  *       Microsoft Corporation - initial API and implementation
  *
  */
+//package org.eclipse.edc.connector.dataplane.framework;
+package org.youdatax.datap;
 
-package org.eclipse.edc.connector.dataplane.framework;
-
-import org.eclipse.edc.connector.dataplane.framework.manager.DataPlaneManagerImpl;
+//import org.eclipse.edc.connector.dataplane.framework.manager.DataPlaneManagerImpl;
 import org.eclipse.edc.connector.dataplane.framework.registry.TransferServiceRegistryImpl;
 import org.eclipse.edc.connector.dataplane.spi.edr.EndpointDataReferenceServiceRegistry;
 import org.eclipse.edc.connector.dataplane.spi.manager.DataPlaneManager;
@@ -38,6 +38,8 @@ import org.eclipse.edc.spi.system.ServiceExtensionContext;
 import org.eclipse.edc.spi.telemetry.Telemetry;
 import org.eclipse.edc.statemachine.StateMachineConfiguration;
 
+import org.youdatax.datap.service.DataPlaneManagerImpl;
+
 import java.time.Clock;
 import java.util.concurrent.Executors;
 
@@ -52,8 +54,9 @@ import static org.eclipse.edc.connector.dataplane.spi.manager.DataPlaneManager.D
 @Provides({ DataPlaneManager.class, TransferServiceRegistry.class })
 @Extension(value = DataPlaneFrameworkExtension.NAME)
 @Deprecated(since = "0.16.0")
+//public class DataPlaneFrameworkExtension implements ServiceExtension {
 public class DataPlaneFrameworkExtension implements ServiceExtension {
-
+	
     public static final String NAME = "Data Plane Framework";
     private static final int DEFAULT_TRANSFER_THREADS = 20;
 
