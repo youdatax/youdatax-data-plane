@@ -11,8 +11,8 @@
  *       Think-it GmbH - initial API and implementation
  *
  */
-
-package org.eclipse.edc.connector.dataplane.provision.http;
+//package org.eclipse.edc.connector.dataplane.provision.http;
+package org.youdatax.datap.http;
 
 import org.eclipse.edc.connector.dataplane.provision.http.logic.ProvisionHttpResourceDefinitionGenerator;
 import org.eclipse.edc.connector.dataplane.provision.http.logic.ProvisionHttpResourceDeprovisioner;
@@ -41,7 +41,8 @@ import static java.lang.String.format;
 import static java.util.Optional.ofNullable;
 
 @Extension(DataPlaneProvisionHttpExtension.NAME)
-public class DataPlaneProvisionHttpExtension implements ServiceExtension {
+//public class DataPlaneProvisionHttpExtension implements ServiceExtension {
+public class DataPlaneProvisionHttpExtension implements ServiceExtension {	
 
     public static final String NAME = "Data Plane Provision Http";
     private static final int DEFAULT_PROVISION_PORT = 8765;
