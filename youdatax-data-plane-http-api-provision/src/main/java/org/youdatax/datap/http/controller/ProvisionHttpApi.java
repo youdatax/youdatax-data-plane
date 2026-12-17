@@ -11,8 +11,8 @@
  *       Think-it GmbH - initial API and implementation
  *
  */
-
-package org.eclipse.edc.connector.dataplane.provision.http.port;
+//package org.eclipse.edc.connector.dataplane.provision.http.port;
+package org.youdatax.datap.http.controller;
 
 public interface ProvisionHttpApi {
 
